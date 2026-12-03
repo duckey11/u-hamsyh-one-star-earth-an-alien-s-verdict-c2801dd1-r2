@@ -8,7 +8,7 @@ import os
 
 TEXT = (
     "I came looking for intelligent life and found a species that bottles "
-    "the rain falling free from the sky, then argues over who owns the clouds. "
+    "the rain falling free from the sky, then fights over who owns the clouds. "
     "One star, and I will not be coming back."
 )
 
